@@ -69,7 +69,7 @@ Now I use the same tools for credit risk and financial markets.
 ## Selected publications
 
 - *Emergence of bacterial glass*,  **PNAS Nexus** (2024) · [paper](https://academic.oup.com/pnasnexus/article/3/7/pgae238/7693663)
-- *Cracks morphology on soft substrates*, **Phys. Rev. E** (2021) [paper](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.103.032602)
+- *Cracks morphology on soft substrates*, **Phys. Rev. E** (2021) . [paper](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.103.032602)
 
 <!-- TODO: add Google Scholar link here -->
 
